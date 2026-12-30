@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Lichtfeld</title>
+    <sparkle:bundleIdentifier>de.lichtfeld.fotowerkzeug</sparkle:bundleIdentifier>
+    <item>
+      <title>Lichtfeld 3.4</title>
+      <pubDate>Wed, 30 Dec 2026 08:35:04 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Lichtfeld findet und installiert neue Versionen jetzt selbst.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.4/Lichtfeld-3.4-macOS-arm64.dmg" length="4466028" type="application/octet-stream" sparkle:edSignature="XiHM8qhwd1lLMULKLxiYcZWHrPXVRhsKBdwxXdV0sa8y8awmSFHPw90AxwFDCI+cMHN/ooY/LF8hyellOD5IAw=="/>
+    </item>
+  </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: i5OWwS+8oSrMLPf+EpkkxbGBz5J5dxgWXUE/TpKNYrG5D5uJTJuyp9oQZpTxbB2+LIKZu6nfj0n5m0rcm8igDg==
+length: 976
+-->
