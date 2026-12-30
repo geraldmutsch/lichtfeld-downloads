@@ -4,17 +4,17 @@
     <title>Lichtfeld</title>
     <sparkle:bundleIdentifier>de.lichtfeld.fotowerkzeug</sparkle:bundleIdentifier>
     <item>
-      <title>Lichtfeld 3.4</title>
-      <pubDate>Wed, 30 Dec 2026 08:35:04 GMT</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>3.4</sparkle:shortVersionString>
+      <title>Lichtfeld 3.4.1</title>
+      <pubDate>Wed, 30 Dec 2026 08:38:02 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>3.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Lichtfeld findet und installiert neue Versionen jetzt selbst.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.4/Lichtfeld-3.4-macOS-arm64.dmg" length="4466028" type="application/octet-stream" sparkle:edSignature="XiHM8qhwd1lLMULKLxiYcZWHrPXVRhsKBdwxXdV0sa8y8awmSFHPw90AxwFDCI+cMHN/ooY/LF8hyellOD5IAw=="/>
+      <description>&lt;p&gt;Testausgabe für die Update-Funktion. Sonst ist alles wie in 3.4.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.4.1/Lichtfeld-3.4.1-macOS-arm64.dmg" length="4465996" type="application/octet-stream" sparkle:edSignature="q2jKQ6PUsZd7eDGej6c1VjP9NVIvUcw9ZF3BzzvUYS/kr7VERMOxQAiVdaViZ4ox5DGr0R/ktTEbHDpfG2cMCg=="/>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: i5OWwS+8oSrMLPf+EpkkxbGBz5J5dxgWXUE/TpKNYrG5D5uJTJuyp9oQZpTxbB2+LIKZu6nfj0n5m0rcm8igDg==
-length: 976
+edSignature: tHhxIBczF0mG5DFVLAjLB+GHP++FUV7YJQ/tWyhJE3lJfxzZQGTI71infmm1wikNuTv2GvaPuTEbwSyerh7KAg==
+length: 988
 -->
