@@ -1,8 +1,8 @@
 {
-  "version": "3.2.1",
-  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.2.1/Lichtfeld-3.2.1-Windows-x64-Setup.exe",
-  "size": 113238373,
-  "sha256": "f7209ca69c6c22fde23a86bed205e76bcb535f3bc6aaf26440c10029792ffbef",
-  "notes": "Testausgabe für die Update-Funktion. Sonst ist alles wie in 3.2.",
-  "signature": "T650hFuRi8Icj4Cy64fjkHCOU7ZZ0nmJJ8fYahqvpI9PLEcNl3+rJImKrxNEY5P0bj6Z7bBw2OYSavoxsFOaAg=="
+  "version": "3.3.0",
+  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.3/Lichtfeld-3.3-Windows-x64-Setup.exe",
+  "size": 113307843,
+  "sha256": "c366e272119f9888a46874acc0b5ea666e1b72bdb9df637dcb8921320ef08c99",
+  "notes": "Neu: Fotos und Videos aus MEGA importieren (Werkzeuge → Aus MEGA importieren). Dafür wird das kostenlose Programm MEGAcmd benötigt.",
+  "signature": "2dpHtF+SFjHpWiRAuPmEp2jYbV6n7fp0iURg2SynJ1EBf2kNo/StXACG+/DvlyzN0Hl0kvu+NHP1Y89vS33EBQ=="
 }
