@@ -1,8 +1,8 @@
 {
-  "version": "3.2.0",
-  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.2/Lichtfeld-3.2-Windows-x64-Setup.exe",
-  "size": 113201281,
-  "sha256": "c9b8da3eddc68b80d047bf1283801d27e04d275ce2d20884935fe935345bc639",
-  "notes": "Lichtfeld findet und installiert neue Versionen jetzt selbst.",
-  "signature": "/jqbVvRxJipZZZWiGuHNqpdOcUSVr8OKVBMQau4fIn9fpobhRMzwa/tjUZ0rOSPH+ijWmlREQSmeK1Z+RtuaBg=="
+  "version": "3.2.1",
+  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.2.1/Lichtfeld-3.2.1-Windows-x64-Setup.exe",
+  "size": 113238373,
+  "sha256": "f7209ca69c6c22fde23a86bed205e76bcb535f3bc6aaf26440c10029792ffbef",
+  "notes": "Testausgabe für die Update-Funktion. Sonst ist alles wie in 3.2.",
+  "signature": "T650hFuRi8Icj4Cy64fjkHCOU7ZZ0nmJJ8fYahqvpI9PLEcNl3+rJImKrxNEY5P0bj6Z7bBw2OYSavoxsFOaAg=="
 }
