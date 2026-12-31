@@ -1,8 +1,8 @@
 {
-  "version": "3.4.0",
-  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.4/Lichtfeld-3.4-Windows-x64-Setup.exe",
-  "size": 113292084,
-  "sha256": "d2602bb2becc21aec042708f0649b11342006eb12c1d5e402040fe2a282466e1",
-  "notes": "Neu: Mehrere Videos zu einem MP4 verbinden – in eigener Reihenfolge, in der Größe des ersten Clips oder in Full HD. Alles bleibt lokal auf deinem PC.",
-  "signature": "y2J/oRftPsvCai3zRj+3C4YnyZqH8BE3PDqjjs145KgqdsOwPMT/bxUHKmW1KFLvW+T48ZKMAyxmhTMaY4+lCw=="
+  "version": "3.5.0",
+  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.5/Lichtfeld-3.5-Windows-x64-Setup.exe",
+  "size": 113327922,
+  "sha256": "efd5e257167251a404c8d89b5c62bb767f9f5ff626f7880e0f6cc6cd6d46875a",
+  "notes": "Neu: Fotos bearbeiten. Öffne ein Foto und drücke E: Rahmen zum Zuschneiden frei ziehen oder ein festes Seitenverhältnis wählen, drehen, spiegeln sowie Helligkeit, Kontrast und Sättigung ändern. Gespeichert wird eine Kopie, das Original bleibt unverändert.",
+  "signature": "d123InAtNtg7d8dQgR3ME97T3kJcKmWo4NUeUprQ9gsQuTCEFQLT0JQbD3wpZAbYjS9qlz/fOqjW98u5plT+Aw=="
 }
