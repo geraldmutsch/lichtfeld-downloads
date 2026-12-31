@@ -4,17 +4,17 @@
     <title>Lichtfeld</title>
     <sparkle:bundleIdentifier>de.lichtfeld.fotowerkzeug</sparkle:bundleIdentifier>
     <item>
-      <title>Lichtfeld 3.4.1</title>
-      <pubDate>Wed, 30 Dec 2026 08:38:02 GMT</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>3.4.1</sparkle:shortVersionString>
+      <title>Lichtfeld 3.5</title>
+      <pubDate>Thu, 31 Dec 2026 13:41:16 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>3.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Testausgabe für die Update-Funktion. Sonst ist alles wie in 3.4.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.4.1/Lichtfeld-3.4.1-macOS-arm64.dmg" length="4465996" type="application/octet-stream" sparkle:edSignature="q2jKQ6PUsZd7eDGej6c1VjP9NVIvUcw9ZF3BzzvUYS/kr7VERMOxQAiVdaViZ4ox5DGr0R/ktTEbHDpfG2cMCg=="/>
+      <description>&lt;p&gt;Neu: Fotos und Videos aus MEGA importieren (Ablage → Aus MEGA importieren). Dafür wird das kostenlose Programm MEGAcmd benötigt.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.5/Lichtfeld-3.5-macOS-arm64.dmg" length="4596394" type="application/octet-stream" sparkle:edSignature="hFb88POeF+LvLa9Q1/Ji9jXDKbPJEx9c8dhOKKaEomEYECfrzfdqIxDYBat5UJpMNEkfJT6+UmkgD1/eTlqdDg=="/>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: tHhxIBczF0mG5DFVLAjLB+GHP++FUV7YJQ/tWyhJE3lJfxzZQGTI71infmm1wikNuTv2GvaPuTEbwSyerh7KAg==
-length: 988
+edSignature: ybcqs3+MXLKPviWm1mxwMm8JxlIL3v8Ob4U7eg47pMfMxZrFQEYiBgqTLD6x3O3W/LFv0HFI/4xikp62+zaJBA==
+length: 1047
 -->
