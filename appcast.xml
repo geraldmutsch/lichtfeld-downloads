@@ -4,17 +4,17 @@
     <title>Lichtfeld</title>
     <sparkle:bundleIdentifier>de.lichtfeld.fotowerkzeug</sparkle:bundleIdentifier>
     <item>
-      <title>Lichtfeld 3.5</title>
-      <pubDate>Thu, 31 Dec 2026 13:41:16 GMT</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>3.5</sparkle:shortVersionString>
+      <title>Lichtfeld 3.6</title>
+      <pubDate>Thu, 31 Dec 2026 13:54:23 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>3.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Neu: Fotos und Videos aus MEGA importieren (Ablage → Aus MEGA importieren). Dafür wird das kostenlose Programm MEGAcmd benötigt.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.5/Lichtfeld-3.5-macOS-arm64.dmg" length="4596394" type="application/octet-stream" sparkle:edSignature="hFb88POeF+LvLa9Q1/Ji9jXDKbPJEx9c8dhOKKaEomEYECfrzfdqIxDYBat5UJpMNEkfJT6+UmkgD1/eTlqdDg=="/>
+      <description>&lt;p&gt;Neu: Fotos bearbeiten. Öffne ein Foto und drücke E: Rahmen zum Zuschneiden frei ziehen oder ein festes Seitenverhältnis wählen, drehen, spiegeln sowie Helligkeit, Kontrast und Sättigung ändern. Gespeichert wird eine Kopie, das Original bleibt unverändert.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.6/Lichtfeld-3.6-macOS-arm64.dmg" length="4642482" type="application/octet-stream" sparkle:edSignature="ypQd5uSUzaKY7URdVEyBhJ6M8OoafH6PxQJOVnPpr2vfiBL9I6sm+S+VQbHTsA3jsCu2Oznr1+UekmKAomjHAg=="/>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ybcqs3+MXLKPviWm1mxwMm8JxlIL3v8Ob4U7eg47pMfMxZrFQEYiBgqTLD6x3O3W/LFv0HFI/4xikp62+zaJBA==
-length: 1047
+edSignature: uJm3l1h3HQr+JFWO5t4sp+toHezxPNqXCzo2Hy4gxb58wdiLNhbcFbFxheTSXe7d9/+ef+GAtxSwthNcOpklAA==
+length: 1177
 -->
