@@ -1,8 +1,8 @@
 {
-  "version": "3.3.0",
-  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.3/Lichtfeld-3.3-Windows-x64-Setup.exe",
-  "size": 113307843,
-  "sha256": "c366e272119f9888a46874acc0b5ea666e1b72bdb9df637dcb8921320ef08c99",
-  "notes": "Neu: Fotos und Videos aus MEGA importieren (Werkzeuge → Aus MEGA importieren). Dafür wird das kostenlose Programm MEGAcmd benötigt.",
-  "signature": "2dpHtF+SFjHpWiRAuPmEp2jYbV6n7fp0iURg2SynJ1EBf2kNo/StXACG+/DvlyzN0Hl0kvu+NHP1Y89vS33EBQ=="
+  "version": "3.4.0",
+  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.4/Lichtfeld-3.4-Windows-x64-Setup.exe",
+  "size": 113292084,
+  "sha256": "d2602bb2becc21aec042708f0649b11342006eb12c1d5e402040fe2a282466e1",
+  "notes": "Neu: Mehrere Videos zu einem MP4 verbinden – in eigener Reihenfolge, in der Größe des ersten Clips oder in Full HD. Alles bleibt lokal auf deinem PC.",
+  "signature": "y2J/oRftPsvCai3zRj+3C4YnyZqH8BE3PDqjjs145KgqdsOwPMT/bxUHKmW1KFLvW+T48ZKMAyxmhTMaY4+lCw=="
 }
