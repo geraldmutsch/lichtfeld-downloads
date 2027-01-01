@@ -1,8 +1,8 @@
 {
-  "version": "3.5.0",
-  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.5/Lichtfeld-3.5-Windows-x64-Setup.exe",
-  "size": 113327922,
-  "sha256": "efd5e257167251a404c8d89b5c62bb767f9f5ff626f7880e0f6cc6cd6d46875a",
-  "notes": "Neu: Fotos bearbeiten. Öffne ein Foto und drücke E: Rahmen zum Zuschneiden frei ziehen oder ein festes Seitenverhältnis wählen, drehen, spiegeln sowie Helligkeit, Kontrast und Sättigung ändern. Gespeichert wird eine Kopie, das Original bleibt unverändert.",
-  "signature": "d123InAtNtg7d8dQgR3ME97T3kJcKmWo4NUeUprQ9gsQuTCEFQLT0JQbD3wpZAbYjS9qlz/fOqjW98u5plT+Aw=="
+  "version": "3.6.0",
+  "url": "https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/windows-3.6/Lichtfeld-3.6-Windows-x64-Setup.exe",
+  "size": 113228359,
+  "sha256": "e79af09bbe9b4afcf852d422ad799441ea56625b4cecf502c4a0a14990ae1294",
+  "notes": "Mehr Möglichkeiten beim Bearbeiten von Fotos (E): Horizont ausrichten, Lichter, Tiefen, Wärme, Dynamik und Vignette einstellen oder alles automatisch anpassen lassen. Halte V gedrückt, um das unbearbeitete Foto zu sehen. Das Original bleibt unverändert.",
+  "signature": "OLexGC/oF+ya6rCy4D38OdXthL+9L+nuN5e113oSJoRKpwZnreoZA/rAKVICdViJRomUm3+RstHWQuEHlHEBCg=="
 }
