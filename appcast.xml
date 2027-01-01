@@ -4,17 +4,17 @@
     <title>Lichtfeld</title>
     <sparkle:bundleIdentifier>de.lichtfeld.fotowerkzeug</sparkle:bundleIdentifier>
     <item>
-      <title>Lichtfeld 3.6</title>
-      <pubDate>Thu, 31 Dec 2026 13:54:23 GMT</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>3.6</sparkle:shortVersionString>
+      <title>Lichtfeld 3.7</title>
+      <pubDate>Fri, 01 Jan 2027 08:10:15 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>3.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Neu: Fotos bearbeiten. Öffne ein Foto und drücke E: Rahmen zum Zuschneiden frei ziehen oder ein festes Seitenverhältnis wählen, drehen, spiegeln sowie Helligkeit, Kontrast und Sättigung ändern. Gespeichert wird eine Kopie, das Original bleibt unverändert.&lt;/p&gt;</description>
-      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.6/Lichtfeld-3.6-macOS-arm64.dmg" length="4642482" type="application/octet-stream" sparkle:edSignature="ypQd5uSUzaKY7URdVEyBhJ6M8OoafH6PxQJOVnPpr2vfiBL9I6sm+S+VQbHTsA3jsCu2Oznr1+UekmKAomjHAg=="/>
+      <description>&lt;p&gt;Mehr Möglichkeiten beim Bearbeiten von Fotos (E): Horizont ausrichten, Lichter, Tiefen, Wärme, Dynamik und Vignette einstellen oder alles automatisch anpassen lassen. Halte V gedrückt, um das unbearbeitete Foto zu sehen. Das Original bleibt unverändert.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/geraldmutsch/lichtfeld-downloads/releases/download/macos-3.7/Lichtfeld-3.7-macOS-arm64.dmg" length="4669021" type="application/octet-stream" sparkle:edSignature="DViKR+DR+9yVu9scqXM5wH6bGeszUHmsu5XoMnAOyW8/TeFPxEBa+P+zBjmg739v6GSTxwFpopXjn8Qs+Zp8DA=="/>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uJm3l1h3HQr+JFWO5t4sp+toHezxPNqXCzo2Hy4gxb58wdiLNhbcFbFxheTSXe7d9/+ef+GAtxSwthNcOpklAA==
-length: 1177
+edSignature: nRc8cVXkkUL21sjGOTqst2a3ktN+Kw2U4bPPg26Jg+5IPXgvw8TvmHlAuJnrCCLHQRRlRtlhyAQ16S6Mw3kMBw==
+length: 1172
 -->
